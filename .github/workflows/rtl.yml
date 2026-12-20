@@ -13,6 +13,7 @@ jobs:
         run: |
           python3 patch_gate.py --json > /tmp/patch-gate-result.json
           python3 build_evidence.py /tmp/patch-gate-result.json /tmp/patch-gate-evidence.html
+          python3 seed_sweep.py --json > /tmp/seed-sweep-report.json
           python3 -m unittest discover -s tests -v
       - uses: actions/upload-artifact@v4
         with:
@@ -20,3 +21,4 @@ jobs:
           path: |
             /tmp/patch-gate-result.json
             /tmp/patch-gate-evidence.html
+            /tmp/seed-sweep-report.json

@@ -1,0 +1,614 @@
+{
+  "seed_start": 1,
+  "seed_count": 32,
+  "cycles_per_seed": 256,
+  "variants": {
+    "baseline": {
+      "passed": 0,
+      "failed": 32,
+      "errors": 0,
+      "full_schedules_passed": 0,
+      "cycles_in_full_passing_schedules": 0,
+      "cycles_checked_ok": 96,
+      "seeds": [
+        {
+          "seed": 1,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 5,
+          "diagnostic": "seed 1 cycle 5: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 2,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 2 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 3,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 3 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 4,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 6,
+          "diagnostic": "seed 4 cycle 6: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 5,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 5,
+          "diagnostic": "seed 5 cycle 5: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 6,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 6 cycle 3: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 7,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 7 cycle 3: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 8,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 4,
+          "diagnostic": "seed 8 cycle 4: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 9,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 9 cycle 3: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 10,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 10 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 11,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 11 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 12,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 4,
+          "diagnostic": "seed 12 cycle 4: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 13,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 13 cycle 3: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 14,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 14 cycle 3: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 15,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 15 cycle 3: in_ready expected 0, observed 1"
+        },
+        {
+          "seed": 16,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 16 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 17,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 17 cycle 2: in_ready expected 0, observed 1"
+        },
+        {
+          "seed": 18,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 6,
+          "diagnostic": "seed 18 cycle 6: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 19,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 19 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 20,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 20 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 21,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 21 cycle 2: in_ready expected 0, observed 1"
+        },
+        {
+          "seed": 22,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 4,
+          "diagnostic": "seed 22 cycle 4: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 23,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 23 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 24,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 24 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 25,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 25 cycle 2: in_ready expected 0, observed 1"
+        },
+        {
+          "seed": 26,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 5,
+          "diagnostic": "seed 26 cycle 5: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 27,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 27 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 28,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 28 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 29,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 29 cycle 2: in_ready expected 0, observed 1"
+        },
+        {
+          "seed": 30,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 5,
+          "diagnostic": "seed 30 cycle 5: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 31,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 31 cycle 2: out_valid expected 1, observed 0"
+        },
+        {
+          "seed": 32,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 32 cycle 2: in_ready expected 0, observed 1"
+        }
+      ]
+    },
+    "naive": {
+      "passed": 0,
+      "failed": 32,
+      "errors": 0,
+      "full_schedules_passed": 0,
+      "cycles_in_full_passing_schedules": 0,
+      "cycles_checked_ok": 302,
+      "seeds": [
+        {
+          "seed": 1,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 7,
+          "diagnostic": "seed 1 cycle 7: out_data expected 0x6f, observed 0xb2"
+        },
+        {
+          "seed": 2,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 6,
+          "diagnostic": "seed 2 cycle 6: out_data expected 0xb0, observed 0xd0"
+        },
+        {
+          "seed": 3,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 14,
+          "diagnostic": "seed 3 cycle 14: out_data expected 0x82, observed 0xd3"
+        },
+        {
+          "seed": 4,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 34,
+          "diagnostic": "seed 4 cycle 34: out_data expected 0x3f, observed 0x25"
+        },
+        {
+          "seed": 5,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 18,
+          "diagnostic": "seed 5 cycle 18: out_data expected 0xe4, observed 0x7c"
+        },
+        {
+          "seed": 6,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 6 cycle 2: out_data expected 0x18, observed 0x01"
+        },
+        {
+          "seed": 7,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 7 cycle 2: out_data expected 0x1c, observed 0x09"
+        },
+        {
+          "seed": 8,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 6,
+          "diagnostic": "seed 8 cycle 6: out_data expected 0x50, observed 0x21"
+        },
+        {
+          "seed": 9,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 10,
+          "diagnostic": "seed 9 cycle 10: out_data expected 0x17, observed 0x67"
+        },
+        {
+          "seed": 10,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 6,
+          "diagnostic": "seed 10 cycle 6: out_data expected 0xe0, observed 0xf1"
+        },
+        {
+          "seed": 11,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 4,
+          "diagnostic": "seed 11 cycle 4: out_data expected 0x37, observed 0x2f"
+        },
+        {
+          "seed": 12,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 14,
+          "diagnostic": "seed 12 cycle 14: out_data expected 0x4f, observed 0x5f"
+        },
+        {
+          "seed": 13,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 7,
+          "diagnostic": "seed 13 cycle 7: out_data expected 0xfe, observed 0xb0"
+        },
+        {
+          "seed": 14,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 14 cycle 2: out_data expected 0x39, observed 0x03"
+        },
+        {
+          "seed": 15,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 2,
+          "diagnostic": "seed 15 cycle 2: out_data expected 0x3d, observed 0x0b"
+        },
+        {
+          "seed": 16,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 8,
+          "diagnostic": "seed 16 cycle 8: out_data expected 0x1b, observed 0xd0"
+        },
+        {
+          "seed": 17,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 17 cycle 3: out_data expected 0x8c, observed 0x0a"
+        },
+        {
+          "seed": 18,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 8,
+          "diagnostic": "seed 18 cycle 8: out_data expected 0x2e, observed 0x5f"
+        },
+        {
+          "seed": 19,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 9,
+          "diagnostic": "seed 19 cycle 9: out_data expected 0xa6, observed 0xcf"
+        },
+        {
+          "seed": 20,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 11,
+          "diagnostic": "seed 20 cycle 11: out_data expected 0xf0, observed 0x91"
+        },
+        {
+          "seed": 21,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 3,
+          "diagnostic": "seed 21 cycle 3: out_data expected 0x8d, observed 0x3b"
+        },
+        {
+          "seed": 22,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 20,
+          "diagnostic": "seed 22 cycle 20: out_data expected 0x42, observed 0xe2"
+        },
+        {
+          "seed": 23,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 6,
+          "diagnostic": "seed 23 cycle 6: out_data expected 0xc6, observed 0xab"
+        },
+        {
+          "seed": 24,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 23,
+          "diagnostic": "seed 24 cycle 23: out_data expected 0xcb, observed 0x20"
+        },
+        {
+          "seed": 25,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 25,
+          "diagnostic": "seed 25 cycle 25: out_data expected 0x41, observed 0x24"
+        },
+        {
+          "seed": 26,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 4,
+          "diagnostic": "seed 26 cycle 4: out_data expected 0x3d, observed 0x7f"
+        },
+        {
+          "seed": 27,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 13,
+          "diagnostic": "seed 27 cycle 13: out_data expected 0xea, observed 0xaf"
+        },
+        {
+          "seed": 28,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 7,
+          "diagnostic": "seed 28 cycle 7: out_data expected 0x35, observed 0x19"
+        },
+        {
+          "seed": 29,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 7,
+          "diagnostic": "seed 29 cycle 7: out_data expected 0x5a, observed 0xab"
+        },
+        {
+          "seed": 30,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 4,
+          "diagnostic": "seed 30 cycle 4: out_data expected 0x0c, observed 0x4e"
+        },
+        {
+          "seed": 31,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 5,
+          "diagnostic": "seed 31 cycle 5: out_data expected 0x1b, observed 0x96"
+        },
+        {
+          "seed": 32,
+          "outcome": "FAIL",
+          "cycles_checked_ok": 12,
+          "diagnostic": "seed 32 cycle 12: out_data expected 0xf4, observed 0x60"
+        }
+      ]
+    },
+    "fixed": {
+      "passed": 32,
+      "failed": 0,
+      "errors": 0,
+      "full_schedules_passed": 32,
+      "cycles_in_full_passing_schedules": 8192,
+      "cycles_checked_ok": 8192,
+      "seeds": [
+        {
+          "seed": 1,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 2,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 3,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 4,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 5,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 6,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 7,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 8,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 9,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 10,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 11,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 12,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 13,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 14,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 15,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 16,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 17,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 18,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 19,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 20,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 21,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 22,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 23,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 24,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 25,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 26,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 27,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 28,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 29,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 30,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 31,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        },
+        {
+          "seed": 32,
+          "outcome": "PASS",
+          "cycles_checked_ok": 256,
+          "diagnostic": null
+        }
+      ]
+    }
+  },
+  "expected_outcomes_observed": true
+}

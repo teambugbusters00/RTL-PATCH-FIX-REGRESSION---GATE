@@ -2,6 +2,17 @@
 
 **An RTL patch should fix the reported failure without breaking behavior that already worked.** This small proof of concept runs that check against three versions of a one-entry, ready/valid buffer. It invokes real SystemVerilog simulation through Icarus Verilog; it is not a canned or Python-only simulation.
 
+## Verified: 32-seed scoreboard sweep
+
+On Icarus Verilog 12.0, the corrected patch passed **32/32 deterministic seeds (1–32), completing 8,192 scoreboard cycles** at 256 per seed. The baseline and target-only patch each failed all 32 seeds with zero simulator errors. Failures stop at the first mismatch; the rejected variants did **not** each complete 8,192 cycles. This measures simulation coverage, not formal correctness.
+
+```sh
+python3 seed_sweep.py
+python3 seed_sweep.py --json > seed-sweep.json
+```
+
+See the [captured per-seed report](evidence/seed-sweep-report.json). Use `--seed-start` and `--seed-count` to reproduce a seed range. The sweep exits 0 when the expected reject/reject/accept pattern holds on all seeds, 1 for an unexpected functional result, and 2 for tool/setup errors. The original single-seed demo remains available below.
+
 ## See the result in 30 seconds
 
 Open [the generated HTML demo](evidence/demo.html) locally in a browser (no install required). It shows real timestamped Icarus samples for the dropped beat and the corrupted stalled beat. [JSON evidence](evidence/report.json) includes the raw samples and all five verdicts.
