@@ -23,3 +23,7 @@ The runner discovers the enclosing v2.1 checkout; if this folder is outside it, 
 The existing directed reset holds `in_valid=0` at the reset edge, and the seeded scoreboard never asserts midstream reset. A mutation that only clears state when `!rst_n && !in_valid` therefore survives both. Each added case first fills the buffer, then asserts reset while a second beat is pending. The test samples after the rising edge, checks that no stale beat emerges on release, and checks that a fresh beat can still be accepted and drained. It never asserts a meaningful value for `out_data` while `out_valid=0`.
 
 This extends the repair-acceptance idea prompted by the public [TuRTLe](https://github.com/Silimate/turtle) RTL evaluation work: more seeds cannot cover a class of events the stimulus never enables. The experiment is standalone; it neither measures an LLM nor establishes comprehensive RTL correctness.
+
+## Where this fits
+
+Silimate's [SMDB release note](https://www.silimate.com/blog/2025-year-end-review) describes its root-cause debugger. This branch focuses on the next question: what did the proposed repair break? For the earlier triage step, see the companion [trace localizer](https://github.com/teambugbusters00/RTL--ROOTE-CAUSE-LOCALIZER-ISSUE). Neither project uses Silimate code or data.

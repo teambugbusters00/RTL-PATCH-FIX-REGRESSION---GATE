@@ -1,5 +1,6 @@
 # RTL Patch Gate
 
+**On this branch:** [Reset-precedence regression](rtl-patch-two-track/README.md). A deliberately wrong patch passed all 32 seed runs but failed both directed tests with reset asserted during traffic. Start there for the results and the one-command reproducer.
 **An RTL patch should fix the reported failure without breaking behavior that already worked.** This small proof of concept runs that check against three versions of a one-entry, ready/valid buffer. It invokes real SystemVerilog simulation through Icarus Verilog; it is not a canned or Python-only simulation.
 
 ## Verified: 32-seed scoreboard sweep
