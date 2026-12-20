@@ -1,0 +1,22 @@
+name: RTL repair regression
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install open-source simulator
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Simulate, verify trace and regenerate evidence
+        run: |
+          python3 patch_gate.py --json > /tmp/patch-gate-result.json
+          python3 build_evidence.py /tmp/patch-gate-result.json /tmp/patch-gate-evidence.html
+          python3 -m unittest discover -s tests -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rtl-simulation-evidence
+          path: |
+            /tmp/patch-gate-result.json
+            /tmp/patch-gate-evidence.html

@@ -1,0 +1,24 @@
+RTL Patch Gate | Icarus Verilog | deterministic seed: 17
+
+baseline: REJECT: original bug still present
+  FAIL  rollover  B must remain buffered after simultaneous pop/push: out_valid expected 1, observed 0
+  PASS  hold
+  PASS  ordered_drain
+  PASS  reset_flush
+  FAIL  scoreboard  seed 17 cycle 2: in_ready expected 0, observed 1
+
+naive: REJECT: regression
+  PASS  rollover
+  FAIL  hold  A must not be overwritten by unaccepted B: out_data expected 0x3a, observed 0xc5
+  PASS  ordered_drain
+  PASS  reset_flush
+  FAIL  scoreboard  seed 17 cycle 3: out_data expected 0x8c, observed 0x0a
+
+fixed: ACCEPT: target and regressions pass
+  PASS  rollover
+  PASS  hold
+  PASS  ordered_drain
+  PASS  reset_flush
+  PASS  scoreboard
+
+Demo sanity check: PASS

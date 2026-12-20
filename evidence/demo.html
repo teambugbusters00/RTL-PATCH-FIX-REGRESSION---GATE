@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTL Patch Gate · simulation evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101521;color:#e5edf7;font:16px/1.5 system-ui,sans-serif}
+main{max-width:830px;margin:auto;padding:32px 18px}h1{margin:4px 0;font-size:2.5rem;line-height:1.1}
+.kicker{font-weight:700;letter-spacing:.09em;color:#7fd5eb}p{margin:10px 0 16px}
+ul{display:flex;flex-wrap:wrap;gap:13px;list-style:none;padding:0}
+li,section{padding:13px 17px;background:#192233;border:1px solid #33415b;border-radius:14px}
+section{margin:14px 0}.chip{font-weight:750;margin:0 0 6px}.fail{color:#ffac9b}.pass{color:#86e6b6}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:530px}
+td,th{padding:8px;text-align:left;border-top:1px solid #33415b}td{font-family:ui-monospace,monospace}
+code{color:#bde4ff}footer{color:#bac8dc;font-size:.92rem;margin-top:18px}
+</style>
+<main><div class="kicker">30-SECOND DEMO · REAL ICARUS VERILOG OUTPUT</div>
+<h1>Fix the bug. Keep the behavior.</h1><p>Three RTL candidates. One targeted reproducer and four regression checks.</p>
+<ul><li>Baseline <strong>3/5</strong></li><li>Naive <strong>3/5</strong></li><li>Fixed <strong>5/5</strong></li></ul><section><p class="chip fail">FAIL · Original bug</p><p>The buffer accepts B while sending A. On the next cycle out_valid drops to 0: B was lost.</p><div class="scroll"><table><thead><tr><th>ns<th>in valid<th>in data (hex)<th>in ready<th>out valid<th>out data (hex)<th>out ready</thead><tbody><tr><td>41</td><td>1</td><td>c5</td><td>1</td><td>1</td><td>3a</td><td>1</td></tr><tr><td>51</td><td>0</td><td>00</td><td>1</td><td>0</td><td>c5</td><td>0</td></tr></tbody></table></div></section><section><p class="chip fail">FAIL · A patch that only passes the reproducer</p><p>The naïve patch passes rollover. Here both ready signals remain 0, yet the buffered output changes from A to B.</p><div class="scroll"><table><thead><tr><th>ns<th>in valid<th>in data (hex)<th>in ready<th>out valid<th>out data (hex)<th>out ready</thead><tbody><tr><td>41</td><td>1</td><td>c5</td><td>0</td><td>1</td><td>3a</td><td>0</td></tr><tr><td>51</td><td>1</td><td>c5</td><td>0</td><td>1</td><td>c5</td><td>0</td></tr></tbody></table></div></section><section><p class="chip pass">PASS · A repair that preserves behavior</p><p>Under the same stall, the corrected patch holds A. It also passes rollover and the other regression checks.</p><div class="scroll"><table><thead><tr><th>ns<th>in valid<th>in data (hex)<th>in ready<th>out valid<th>out data (hex)<th>out ready</thead><tbody><tr><td>41</td><td>1</td><td>c5</td><td>0</td><td>1</td><td>3a</td><td>0</td></tr><tr><td>51</td><td>1</td><td>c5</td><td>0</td><td>1</td><td>3a</td><td>0</td></tr></tbody></table></div></section>
+<footer>Data generated from the standalone fixture at seed 17. Reproduce with <code>python3 patch_gate.py --json</code>. The snapshots show simulator samples one nanosecond after the falling edge; they are not a timing-signoff waveform.</footer>
+</main></html>

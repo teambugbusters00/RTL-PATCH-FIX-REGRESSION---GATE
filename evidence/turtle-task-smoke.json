@@ -1,0 +1,12 @@
+{
+  "turtle_commit": "3f37967d1cba8a34748274c5570d46b341642d1b",
+  "check": "task interface and upstream registry constructor",
+  "scores": {
+    "candidates": 3,
+    "target_passes": 2,
+    "accepted": 1,
+    "regression_rejects": 1,
+    "original_bug_rejects": 1,
+    "compile_or_sim_errors": 0
+  }
+}
