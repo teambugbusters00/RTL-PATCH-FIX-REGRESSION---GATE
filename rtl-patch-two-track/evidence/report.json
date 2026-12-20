@@ -1,0 +1,88 @@
+{
+  "seed_range": [
+    1,
+    32
+  ],
+  "cycles_per_seed": 256,
+  "variants": {
+    "reset_priority_mutant": {
+      "v21_gate": "PASS",
+      "v21_checks": [
+        {
+          "case": "rollover",
+          "outcome": "PASS"
+        },
+        {
+          "case": "hold",
+          "outcome": "PASS"
+        },
+        {
+          "case": "ordered_drain",
+          "outcome": "PASS"
+        },
+        {
+          "case": "reset_flush",
+          "outcome": "PASS"
+        },
+        {
+          "case": "scoreboard",
+          "outcome": "PASS"
+        }
+      ],
+      "v21_sweep_passed": 32,
+      "v21_sweep_completed_cycles": 8192,
+      "v21_sweep_failures": [],
+      "new_checks": [
+        {
+          "case": "reset_stalled",
+          "outcome": "FAIL",
+          "diagnostic": "reset must flush despite active input: expected valid=0 data=0x00; observed valid=1 data=0x3a"
+        },
+        {
+          "case": "reset_with_ready",
+          "outcome": "FAIL",
+          "diagnostic": "reset must flush despite active input: expected valid=0 data=0x00; observed valid=1 data=0xc5"
+        }
+      ]
+    },
+    "fixed": {
+      "v21_gate": "PASS",
+      "v21_checks": [
+        {
+          "case": "rollover",
+          "outcome": "PASS"
+        },
+        {
+          "case": "hold",
+          "outcome": "PASS"
+        },
+        {
+          "case": "ordered_drain",
+          "outcome": "PASS"
+        },
+        {
+          "case": "reset_flush",
+          "outcome": "PASS"
+        },
+        {
+          "case": "scoreboard",
+          "outcome": "PASS"
+        }
+      ],
+      "v21_sweep_passed": 32,
+      "v21_sweep_completed_cycles": 8192,
+      "v21_sweep_failures": [],
+      "new_checks": [
+        {
+          "case": "reset_stalled",
+          "outcome": "PASS"
+        },
+        {
+          "case": "reset_with_ready",
+          "outcome": "PASS"
+        }
+      ]
+    }
+  },
+  "expected_outcomes_observed": true
+}
